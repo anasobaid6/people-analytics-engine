@@ -1,0 +1,6 @@
+pandas
+numpy
+Faker
+textblob
+streamlit
+plotly
